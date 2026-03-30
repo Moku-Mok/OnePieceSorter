@@ -1,0 +1,102 @@
+[
+    {
+        "episode": "episode",
+        "rating": "rating",
+        "goat": "goat"
+    },
+    {
+        "episode": "1",
+        "rating": "10",
+        "goat": "Luffy"
+    },
+    {
+        "episode": "350",
+        "rating": "6",
+        "goat": "Brook"
+    },
+    {
+        "episode": "351",
+        "rating": "7",
+        "goat": "Usopp"
+    },
+    {
+        "episode": "352",
+        "rating": "5",
+        "goat": "Brok"
+    },
+    {
+        "episode": "353",
+        "rating": "10",
+        "goat": "Brook"
+    },
+    {
+        "episode": "354",
+        "rating": "2.5",
+        "goat": "Franky"
+    },
+    {
+        "episode": "355",
+        "rating": "3",
+        "goat": "Usopp"
+    },
+    {
+        "episode": "356",
+        "rating": "3",
+        "goat": "Usopp"
+    },
+    {
+        "episode": "357",
+        "rating": "5",
+        "goat": "Zoro"
+    },
+    {
+        "episode": "358",
+        "rating": "2",
+        "goat": "Kumacy"
+    },
+    {
+        "episode": "359",
+        "rating": "3",
+        "goat": "Usopp"
+    },
+    {
+        "episode": "360",
+        "rating": "10",
+        "goat": "Usopp"
+    },
+    {
+        "episode": "361",
+        "rating": "5",
+        "goat": "Chopper"
+    },
+    {
+        "episode": "362",
+        "rating": "5",
+        "goat": "Usopp"
+    },
+    {
+        "episode": "376",
+        "rating": "7",
+        "goat": "Kuma"
+    },
+    {
+        "episode": "377",
+        "rating": "9",
+        "goat": "Zoro"
+    },
+    {
+        "episode": "378",
+        "rating": "10",
+        "goat": "Brook"
+    },
+    {
+        "episode": "379",
+        "rating": "10",
+        "goat": "Brook"
+    },
+    {
+        "episode": "380",
+        "rating": "6",
+        "goat": "Brook"
+    }
+]
